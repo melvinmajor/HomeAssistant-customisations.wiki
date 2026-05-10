@@ -76,3 +76,11 @@ Includes:
 ![Automations view](https://github.com/melvinmajor/HomeAssistant-customisations/blob/main/wiki/automationView.jpg)
 
 This screen is focusing on key helpers and automations state.
+
+---
+
+## Maintenance
+
+![Maintenance view](https://github.com/melvinmajor/HomeAssistant-customisations/blob/main/wiki/maintenanceView.jpg)
+
+This screen is focusing on everything related to periodic maintenance of devices connected to Home Assistant.
