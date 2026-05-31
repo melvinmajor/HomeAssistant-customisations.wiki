@@ -7,7 +7,9 @@ Each section highlights a specific view, its purpose, and key features.
 
 ## 📱 Shortcut View (meant for mobile use)
 
-<img src="https://github.com/melvinmajor/HomeAssistant-customisations/blob/main/wiki/shortcutView-Mobile.jpg" alt="Shortcut page view, meant for mobile use" height="800"> <img src="https://github.com/melvinmajor/HomeAssistant-customisations/blob/main/wiki/shortCutView-Mobile-NavbarMenu.jpg" alt="Navbar menu extended on shortcut page view" height="800">
+| Shortcut view | Navbar menu extended |
+|---|---|
+| <img src="https://github.com/melvinmajor/HomeAssistant-customisations/blob/main/wiki/shortcutView-Mobile.jpg" alt="Shortcut page view, meant for mobile use" height="800"> | <img src="https://github.com/melvinmajor/HomeAssistant-customisations/blob/main/wiki/shortCutView-Mobile-NavbarMenu.jpg" alt="Navbar menu extended on shortcut page view" height="800"> |
 
 Optimized version for smartphones.
 
@@ -84,3 +86,13 @@ This screen is focusing on key helpers and automations state.
 ![Maintenance view](https://github.com/melvinmajor/HomeAssistant-customisations/blob/main/wiki/maintenanceView.jpg)
 
 This screen is focusing on everything related to periodic maintenance of devices connected to Home Assistant.
+
+---
+
+## E-Ink display
+
+| <img src="https://github.com/melvinmajor/HomeAssistant-customisations/blob/main/wiki/kindle_display.png" alt="Home Status e-ink display" height="800"> |
+|---|
+
+I decided to repurpose an old Amazon Kindle Paperwhite 5 (EY21, 2012 model) as a Home Status screen.
+Basic approach, the idea is to make it as readable as possible, with key weather data and soon our shared calendar as well.
