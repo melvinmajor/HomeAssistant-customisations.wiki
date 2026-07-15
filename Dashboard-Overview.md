@@ -16,6 +16,10 @@ Optimized version for smartphones.
 With this view, pretty much everything necessary is accessible.
 The focus is made on vertical stacking, pop-up screens and faster interactions.
 
+Here is how it renders on landscape mode (desktop and tablets):
+
+![Shortcut view](https://github.com/melvinmajor/HomeAssistant-customisations/blob/main/wiki/shortcutView-Desktop.jpg)
+
 ---
 
 ## Home
