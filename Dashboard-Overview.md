@@ -99,4 +99,11 @@ This screen is focusing on everything related to periodic maintenance of devices
 |---|
 
 I decided to repurpose an old Amazon Kindle Paperwhite 5 (EY21, 2012 model) as a Home Status screen.
-Basic approach, the idea is to make it as readable as possible, with key weather data and soon our shared calendar as well.
+Basic approach made on this as the idea is to make it as readable as possible.
+
+Includes:
+
+* key weather data,
+* room temperatures,
+* living room AQI status,
+* waste collection info.
